@@ -1,5 +1,5 @@
 version = 1
-revision = 2
+revision = 5
 requires-python = ">=3.10"
 
 [[package]]
@@ -326,7 +326,7 @@ crypto = [
 
 [[package]]
 name = "spiffe"
-version = "0.3.2"
+version = "0.4.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cryptography" },
@@ -337,9 +337,9 @@ dependencies = [
     { name = "pyasn1-modules" },
     { name = "pyjwt", extra = ["crypto"] },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/38/f9/ad650883b7794ab51e9c43922fada45d80fbcb70b790f8a3dfa89c5751ef/spiffe-0.3.2.tar.gz", hash = "sha256:949819e71869c86840c7740d6a9b0c616f0a19886899158da68dfdeb59bd0be1", size = 42053, upload-time = "2026-10-01T16:07:25.876Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/0c/eb/05f82d87b9f7f0b714c887768c4941595fd35cfcbb0a6ea5e0adceee011c/spiffe-0.4.0.tar.gz", hash = "sha256:47372f000c489e4f7d2b810fd33ee1ff1e574d327116996c11e93fa47831f2bd", size = 44687, upload-time = "2026-10-29T16:32:48.914Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/8c/ce/fc633ce1bfd09aec8fa669f344e81b166fd5fea402b2d38de05625365ec3/spiffe-0.3.2-py3-none-any.whl", hash = "sha256:24137c1fbf70abe42165ccefadc00e3793f868cf44861357018c686862ccc8f0", size = 59575, upload-time = "2026-10-01T16:07:24.577Z" },
+    { url = "https://files.pythonhosted.org/packages/c6/69/98212b7564db9ad87acee5eb882ff0f5abddcb95739f9606834696f9eae3/spiffe-0.4.0-py3-none-any.whl", hash = "sha256:7eb153709314e0bff86975cb4f20b1da8d949360e1d630eeda1ac20d0524117c", size = 61791, upload-time = "2026-10-29T16:32:47.921Z" },
 ]
 
 [[package]]
@@ -354,7 +354,7 @@ dependencies = [
 [package.metadata]
 requires-dist = [
     { name = "pyjwt", extras = ["crypto"], specifier = ">=2.10,<3" },
-    { name = "spiffe", specifier = ">=0.3.2,<0.4" },
+    { name = "spiffe", specifier = ">=0.3.2,<0.5" },
 ]
 
 [[package]]
